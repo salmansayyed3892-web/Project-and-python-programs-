@@ -9,8 +9,8 @@ Chai adda project using python and C and python programs
 [View C Project]. https://github.com/salmansayyed3892-web/Chai-Addaa
 
 ## 3. Python Programs
-[Functions, Dictionary and Tuples](PYTHON_PROGRAMS_FOLDER_LINK)
-
+[Functions, Dictionary and Tuples]. 
+https://github.com/salmansayyed3892-web/Python-programs-Function-Dictionary-Tuples-
 ---
 Created by Salman Sayyed
-Roll No: 54018
+Roll No:54018
