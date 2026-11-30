@@ -3,7 +3,7 @@ Chai adda project using python and C and python programs
 # My Programming Projects
 
 ## 1. Python Project - Chai Adda
-[View Live Project](YOUR_STREAMLIT_LINK)
+[View Live Project]https://chaiadda.streamlit.app/
 
 ## 2. C Programming Project
 [View C Project](C_PROJECT_FOLDER_LINK)
